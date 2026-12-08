@@ -22,13 +22,13 @@ cadet at **42 Kuala Lumpur (42KL)** &nbsp;|&nbsp; studying **Computer Science** 
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 13 hrs 47 mins
+Total Time: 13 hrs 46 mins
 
-Markdown     4 hrs 26 mins         ████████░░░░░░░░░░░░░░░░░   32.19 %
-Astro        2 hrs 41 mins         █████░░░░░░░░░░░░░░░░░░░░   19.47 %
-TypeScript   1 hr 30 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   11.00 %
-Docker       1 hr 18 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.43 %
-Scala        45 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.55 %
+Markdown     4 hrs 12 mins         ███████▓░░░░░░░░░░░░░░░░░   30.62 %
+Astro        2 hrs 18 mins         ████▒░░░░░░░░░░░░░░░░░░░░   16.76 %
+Scala        2 hrs 1 min           ███▓░░░░░░░░░░░░░░░░░░░░░   14.69 %
+TypeScript   1 hr 30 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.90 %
+Other        44 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.41 %
 ```
 
 <!--END_SECTION:waka-->
